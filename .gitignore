@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Streamlit y secretos (por si luego agregas claves)
+.streamlit/secrets.toml
+.env
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
